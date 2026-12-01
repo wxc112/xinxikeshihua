@@ -2,7 +2,7 @@
 
 **01 唯一主归属：05 地理图型**；**02 主标签：07 地标型 Location**；辅助检索：Mixed Charts。
 
-![Fortune 版权方网页原图](https://content.fortune.com/wp-content/uploads/2020/05/MAP_500_cities_1-1.png)
+[Fortune 版权方网页原图（外链）](https://content.fortune.com/wp-content/uploads/2020/05/MAP_500_cities_1-1.png)
 
 > 上图是版权方官方网站提供的网页版；用户提交的深青灰色杂志版与此有背景、重点圆配色、标题位置差异。本公开仓库不重新托管原图文件。参见 [图像版本与版权说明](./原图来源.md)。
 

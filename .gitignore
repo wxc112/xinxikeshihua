@@ -1,0 +1,20 @@
+# 临时下载缓存与原始副本
+repo.zip
+temp_repo/
+
+# 推送用的临时 JSON
+_batch1.json
+_push07.json
+_push_payload.json
+_cleanup_images.py
+
+# 本地工作记录，不入库
+.workbuddy/
+
+# 图片文件一律不入库（仅保留文字与外链）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
