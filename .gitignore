@@ -2,15 +2,13 @@
 repo.zip
 temp_repo/
 
-# 推送用的临时 JSON
+# 推送用的临时 JSON、本地审计／导入脚本、参照资料下载缓存（一律不入库）
 _batch1.json
 _push07.json
 _push_payload.json
-_cleanup_images.py
-_audit.py
-_fix.py
-_fix_import_text.py
-_api_push.py
+_*.py
+tt_ir/
+tt_ir.zip
 
 # 本地工作记录，不入库
 .workbuddy/
