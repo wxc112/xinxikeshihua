@@ -20,3 +20,7 @@ tt_ir.zip
 *.gif
 *.webp
 *.bmp
+
+# 参照资料下载缓存（不入库）
+ref_repo/
+ref_repo.zip
