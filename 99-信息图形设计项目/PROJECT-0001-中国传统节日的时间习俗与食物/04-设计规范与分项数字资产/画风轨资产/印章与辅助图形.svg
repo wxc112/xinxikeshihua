@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450"><rect width="1200" height="450" fill="#F7F3EA"/><text x="60" y="60" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="500" fill="#1F2421" text-anchor="start" >画风轨资产｜印章、分隔纹样与辅助图形（不承担数值含义）</text>
+<g transform="translate(80,110)"><rect x="0" y="0" width="110" height="110" rx="6" fill="#B83B2A"/><rect x="7" y="7" width="96" height="96" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/><text x="55" y="48" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="500" fill="#FFFFFF" text-anchor="middle" >岁时</text><text x="55" y="86" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="500" fill="#FFFFFF" text-anchor="middle" >节令</text></g>
+<line x1="240" y1="165" x2="1080" y2="165" stroke="#B83B2A" stroke-width="3"/>
+<line x1="240" y1="180" x2="1080" y2="180" stroke="#DED7C8" stroke-width="1"/>
+<circle cx="250" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="280" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="310" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="340" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="370" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="400" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="430" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="460" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="490" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="520" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="550" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="580" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="610" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="640" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="670" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="700" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="730" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="760" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="790" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="820" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="850" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="880" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="910" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="940" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="970" cy="235" r="3" fill="#B83B2A"/>
+<circle cx="1000" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="1030" cy="235" r="3" fill="#DED7C8"/>
+<circle cx="1060" cy="235" r="3" fill="#DED7C8"/>
+<rect x="240" y="280" width="840" height="120" rx="6" fill="#FCFAF5" stroke="#DED7C8"/>
+<text x="265" y="325" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" font-weight="400" fill="#1F2421" text-anchor="start" >辅助图形使用规则：仅作分组与节奏呼吸，不承担数值含义；无箭头引线</text>
+<text x="265" y="360" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#676B64" text-anchor="start" >图底分离：卡片底 #FCFAF5 与背景 #F7F3EA 明度差 ≥ 8%，文字墨黑 #1F2421</text></svg>

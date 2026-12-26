@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2980" viewBox="0 0 1200 2980"><rect width="1200" height="2980" fill="#F7F3EA"/><rect x="0" y="0" width="1200" height="8" fill="#B83B2A"/>
+<rect x="40" y="40" width="1120" height="2930" fill="none" stroke="#DED7C8" stroke-width="1"/>
+<g transform="translate(1040,58)"><rect width="92" height="92" rx="5" fill="#B83B2A"/><rect x="6" y="6" width="80" height="80" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.6"/><text x="46" y="40" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="25" font-weight="500" fill="#FFFFFF" text-anchor="middle" >岁时</text><text x="46" y="72" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="25" font-weight="500" fill="#FFFFFF" text-anchor="middle" >节令</text></g>
+<text x="60" y="122" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="62" font-weight="500" fill="#1F2421" text-anchor="start" >岁时节令</text>
+<text x="60" y="172" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="30" font-weight="500" fill="#B83B2A" text-anchor="start" >中国传统节日的时间、习俗与食物</text>
+<text x="60" y="212" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" fill="#676B64" text-anchor="start" >一岁十节，依时令依次落位；每一节点都以「做什么」与「吃什么」成对承载</text>
+<text x="60" y="238" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="17" font-weight="400" fill="#676B64" text-anchor="start" >团圆、祭祖、祈福与驱疫的共同愿望。</text>
+<line x1="60" y1="256" x2="1140" y2="256" stroke="#B83B2A" stroke-width="3"/>
+<text x="60" y="290" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#676B64" text-anchor="start" >（初稿 v1：未装配顶部 12 月总览轴）</text>
+<line x1="120" y1="430" x2="120" y2="2318" stroke="#1F2421" stroke-width="2"/>
+<circle cx="120" cy="465.0" r="10" fill="#B83B2A"/>
+<line x1="130" y1="465.0" x2="170" y2="465.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="370" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="370" width="4" height="190" fill="#B83B2A"/>
+<text x="192" y="414" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >春节</text>
+<text x="192" y="442" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历正月初一</text>
+<text x="192" y="464" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 1月21日—2月20日</text>
+<rect x="192" y="478" width="76" height="22" rx="3" fill="#B83B2A"/>
+<text x="230" y="493" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" text-anchor="middle" >法定 4 天</text>
+<rect x="276" y="478" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="342" y="493" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<rect x="416" y="478" width="104" height="22" rx="3" fill="none" stroke="#A97B36" stroke-width="1"/>
+<text x="468" y="493" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#A97B36" text-anchor="middle" >2024年人类非遗</text>
+<line x1="425" y1="388" x2="425" y2="542" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="388" x2="790" y2="542" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="406" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="427" r="4" fill="#B83B2A"/>
+<text x="466" y="432" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >年夜饭</text>
+<circle cx="452" cy="452" r="4" fill="#B83B2A"/>
+<text x="466" y="457" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >守岁</text>
+<circle cx="452" cy="477" r="4" fill="#B8843B"/>
+<text x="466" y="482" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >拜年</text>
+<circle cx="452" cy="502" r="4" fill="#B8843B"/>
+<text x="466" y="507" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >贴春联</text>
+<circle cx="452" cy="527" r="4" fill="#2F5D7C"/>
+<text x="466" y="532" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >祭祖</text>
+<text x="810" y="406" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="436" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >年夜饭</text>
+<text x="810" y="452" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >全国汉族及多民族地区</text>
+<text x="810" y="476" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >饺子</text>
+<text x="810" y="492" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >北方为主</text>
+<text x="810" y="516" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >年糕</text>
+<text x="810" y="532" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >南方为主</text>
+<circle cx="120" cy="667.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="667.0" x2="170" y2="667.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="572" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="572" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="616" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >元宵节</text>
+<text x="192" y="644" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历正月十六</text>
+<text x="192" y="666" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 2月4日—3月6日</text>
+<rect x="192" y="680" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="258" y="695" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第二批（2008）</text>
+<line x1="425" y1="590" x2="425" y2="744" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="590" x2="790" y2="744" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="608" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="629" r="4" fill="#7A4A6B"/>
+<text x="466" y="634" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >赏花灯</text>
+<circle cx="452" cy="659" r="4" fill="#7A4A6B"/>
+<text x="466" y="664" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >猜灯谜</text>
+<circle cx="452" cy="689" r="4" fill="#B8843B"/>
+<text x="466" y="694" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >走百病</text>
+<text x="810" y="608" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="638" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >元宵</text>
+<text x="810" y="654" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >北方为主（滚制）</text>
+<text x="810" y="678" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >汤圆</text>
+<text x="810" y="694" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >南方为主（包制）</text>
+<circle cx="120" cy="869.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="869.0" x2="170" y2="869.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="774" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="774" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="818" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >二月二·龙抬头</text>
+<text x="192" y="846" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历二月初二</text>
+<text x="192" y="868" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 3月—4月</text>
+<rect x="192" y="882" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="258" y="897" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第三批（2011，中和节）</text>
+<line x1="425" y1="792" x2="425" y2="946" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="792" x2="790" y2="946" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="810" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="831" r="4" fill="#B8843B"/>
+<text x="466" y="836" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >龙抬头祈雨</text>
+<circle cx="452" cy="861" r="4" fill="#B8843B"/>
+<text x="466" y="866" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >打囤</text>
+<text x="810" y="810" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="840" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >龙须面</text>
+<text x="810" y="856" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >北方为主</text>
+<text x="810" y="880" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >炒豆</text>
+<text x="810" y="896" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >华北为主</text>
+<circle cx="120" cy="1071.0" r="10" fill="#B83B2A"/>
+<line x1="130" y1="1071.0" x2="170" y2="1071.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="976" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="976" width="4" height="190" fill="#B83B2A"/>
+<text x="192" y="1020" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >清明节</text>
+<text x="192" y="1048" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >公历节气 · 4月4—6日</text>
+<text x="192" y="1070" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 4月4日—4月6日</text>
+<rect x="192" y="1084" width="76" height="22" rx="3" fill="#B83B2A"/>
+<text x="230" y="1099" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" text-anchor="middle" >法定 1 天</text>
+<rect x="276" y="1084" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="342" y="1099" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<line x1="425" y1="994" x2="425" y2="1148" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="994" x2="790" y2="1148" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="1012" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="1033" r="4" fill="#2F5D7C"/>
+<text x="466" y="1038" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >扫墓祭祖</text>
+<circle cx="452" cy="1063" r="4" fill="#7A4A6B"/>
+<text x="466" y="1068" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >踏青</text>
+<circle cx="452" cy="1093" r="4" fill="#4E7C5A"/>
+<text x="466" y="1098" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >插柳</text>
+<circle cx="452" cy="1123" r="4" fill="#7A4A6B"/>
+<text x="466" y="1128" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >植树</text>
+<text x="810" y="1012" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="1042" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >青团</text>
+<text x="810" y="1058" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >江南为主</text>
+<text x="810" y="1082" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >煮鸡蛋</text>
+<text x="810" y="1098" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >华北为主</text>
+<circle cx="120" cy="1273.0" r="10" fill="#B83B2A"/>
+<line x1="130" y1="1273.0" x2="170" y2="1273.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1178" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1178" width="4" height="190" fill="#B83B2A"/>
+<text x="192" y="1222" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >端午节</text>
+<text x="192" y="1250" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历五月初五</text>
+<text x="192" y="1272" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 5月26日—6月24日</text>
+<rect x="192" y="1286" width="76" height="22" rx="3" fill="#B83B2A"/>
+<text x="230" y="1301" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" text-anchor="middle" >法定 1 天</text>
+<rect x="276" y="1286" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="342" y="1301" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<rect x="416" y="1286" width="104" height="22" rx="3" fill="none" stroke="#A97B36" stroke-width="1"/>
+<text x="468" y="1301" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#A97B36" text-anchor="middle" >2009年人类非遗</text>
+<line x1="425" y1="1196" x2="425" y2="1350" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="1196" x2="790" y2="1350" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="1214" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="1235" r="4" fill="#7A4A6B"/>
+<text x="466" y="1240" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >赛龙舟</text>
+<circle cx="452" cy="1265" r="4" fill="#4E7C5A"/>
+<text x="466" y="1270" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >挂艾草菖蒲</text>
+<circle cx="452" cy="1295" r="4" fill="#4E7C5A"/>
+<text x="466" y="1300" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >佩香囊</text>
+<text x="810" y="1214" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="1244" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >粽子</text>
+<text x="810" y="1260" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >全国</text>
+<text x="810" y="1284" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >艾叶煮蛋</text>
+<text x="810" y="1300" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >华北为主</text>
+<circle cx="120" cy="1475.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="1475.0" x2="170" y2="1475.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1380" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1380" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="1424" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >七夕节</text>
+<text x="192" y="1452" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历七月初七</text>
+<text x="192" y="1474" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 8月—9月</text>
+<rect x="192" y="1488" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="258" y="1503" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<line x1="425" y1="1398" x2="425" y2="1552" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="1398" x2="790" y2="1552" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="1416" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="1437" r="4" fill="#C66B3D"/>
+<text x="466" y="1442" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >乞巧</text>
+<circle cx="452" cy="1467" r="4" fill="#C66B3D"/>
+<text x="466" y="1472" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >拜织女</text>
+<text x="810" y="1416" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="1446" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >巧果</text>
+<text x="810" y="1462" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >江南为主</text>
+<text x="810" y="1486" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >时令瓜果</text>
+<text x="810" y="1502" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >全国</text>
+<circle cx="120" cy="1677.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="1677.0" x2="170" y2="1677.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1582" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1582" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="1626" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >中元节</text>
+<text x="192" y="1654" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历七月十六</text>
+<text x="192" y="1676" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 8月—9月</text>
+<rect x="192" y="1690" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="258" y="1705" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第三批（2011）</text>
+<line x1="425" y1="1600" x2="425" y2="1754" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="1600" x2="790" y2="1754" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="1618" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="1639" r="4" fill="#2F5D7C"/>
+<text x="466" y="1644" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >祭祖烧纸</text>
+<circle cx="452" cy="1669" r="4" fill="#2F5D7C"/>
+<text x="466" y="1674" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >荐新</text>
+<text x="810" y="1618" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="1648" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >时令瓜果</text>
+<text x="810" y="1664" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >各地不一</text>
+<circle cx="120" cy="1879.0" r="10" fill="#B83B2A"/>
+<line x1="130" y1="1879.0" x2="170" y2="1879.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1784" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1784" width="4" height="190" fill="#B83B2A"/>
+<text x="192" y="1828" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >中秋节</text>
+<text x="192" y="1856" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历八月十六</text>
+<text x="192" y="1878" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 9月7日—10月6日</text>
+<rect x="192" y="1892" width="76" height="22" rx="3" fill="#B83B2A"/>
+<text x="230" y="1907" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" text-anchor="middle" >法定 1 天</text>
+<rect x="276" y="1892" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="342" y="1907" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<line x1="425" y1="1802" x2="425" y2="1956" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="1802" x2="790" y2="1956" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="1820" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="1841" r="4" fill="#7A4A6B"/>
+<text x="466" y="1846" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >赏月</text>
+<circle cx="452" cy="1871" r="4" fill="#B83B2A"/>
+<text x="466" y="1876" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >团圆家宴</text>
+<circle cx="452" cy="1901" r="4" fill="#B8843B"/>
+<text x="466" y="1906" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >馈赠月饼</text>
+<text x="810" y="1820" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="1850" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >月饼</text>
+<text x="810" y="1866" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >全国</text>
+<text x="810" y="1890" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >桂花酒</text>
+<text x="810" y="1906" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >江南为主</text>
+<text x="810" y="1930" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >菱藕</text>
+<text x="810" y="1946" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >江南为主</text>
+<circle cx="120" cy="2081.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="2081.0" x2="170" y2="2081.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1986" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="1986" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="2030" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >重阳节</text>
+<text x="192" y="2058" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历九月初九</text>
+<text x="192" y="2080" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 10月—11月</text>
+<rect x="192" y="2094" width="132" height="22" rx="3" fill="none" stroke="#2F5D7C" stroke-width="1"/>
+<text x="258" y="2109" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#2F5D7C" text-anchor="middle" >第一批（2006）</text>
+<line x1="425" y1="2004" x2="425" y2="2158" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="2004" x2="790" y2="2158" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="2022" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="2043" r="4" fill="#7A4A6B"/>
+<text x="466" y="2048" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >登高</text>
+<circle cx="452" cy="2073" r="4" fill="#3E6B62"/>
+<text x="466" y="2078" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >敬老</text>
+<circle cx="452" cy="2103" r="4" fill="#3E6B62"/>
+<text x="466" y="2108" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >赏菊饮菊酒</text>
+<text x="810" y="2022" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="2052" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >重阳糕</text>
+<text x="810" y="2068" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >江南及全国</text>
+<text x="810" y="2092" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >菊花酒</text>
+<text x="810" y="2108" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >传统记载</text>
+<circle cx="120" cy="2283.0" r="10" fill="#2F5D7C"/>
+<line x1="130" y1="2283.0" x2="170" y2="2283.0" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="2188" width="970" height="190" rx="6" fill="#F3EEE3" stroke="#DED7C8" stroke-width="1"/>
+<rect x="170" y="2188" width="4" height="190" fill="#2F5D7C"/>
+<text x="192" y="2232" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="27" font-weight="500" fill="#1F2421" text-anchor="start" >腊八节</text>
+<text x="192" y="2260" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#2F5D7C" text-anchor="start" >农历腊月初八</text>
+<text x="192" y="2282" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >约 12月—次年1月</text>
+<line x1="425" y1="2206" x2="425" y2="2360" stroke="#DED7C8" stroke-width="1"/>
+<line x1="790" y1="2206" x2="790" y2="2360" stroke="#DED7C8" stroke-width="1"/>
+<text x="445" y="2224" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#B83B2A" text-anchor="start" >习俗</text>
+<circle cx="452" cy="2245" r="4" fill="#B8843B"/>
+<text x="466" y="2250" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >熬粥施粥</text>
+<circle cx="452" cy="2275" r="4" fill="#B8843B"/>
+<text x="466" y="2280" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >泡腊八蒜</text>
+<text x="810" y="2224" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#2F5D7C" text-anchor="start" >应节食物</text>
+<text x="810" y="2254" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >腊八粥</text>
+<text x="810" y="2270" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >全国</text>
+<text x="810" y="2294" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="500" fill="#1F2421" text-anchor="start" >腊八蒜</text>
+<text x="810" y="2310" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >华北为主</text>
+<line x1="60" y1="2400" x2="1140" y2="2400" stroke="#B83B2A" stroke-width="2"/>
+<text x="60" y="2434" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#1F2421" text-anchor="start" >图例｜习俗类别（色点）</text>
+<circle cx="66" cy="2457" r="4" fill="#B83B2A"/><text x="78" y="2462" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >团圆聚餐</text>
+<circle cx="321" cy="2457" r="4" fill="#2F5D7C"/><text x="333" y="2462" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >祭祖缅怀</text>
+<circle cx="576" cy="2457" r="4" fill="#B8843B"/><text x="588" y="2462" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >祈福纳祥</text>
+<circle cx="831" cy="2457" r="4" fill="#4E7C5A"/><text x="843" y="2462" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >驱邪避疫</text>
+<circle cx="66" cy="2483" r="4" fill="#7A4A6B"/><text x="78" y="2488" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >游艺娱乐</text>
+<circle cx="321" cy="2483" r="4" fill="#3E6B62"/><text x="333" y="2488" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >敬老孝亲</text>
+<circle cx="576" cy="2483" r="4" fill="#C66B3D"/><text x="588" y="2488" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >乞巧祈慧</text>
+<text x="60" y="2526" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#1F2421" text-anchor="start" >图例｜食物类别（色标）</text>
+<rect x="60" y="2543" width="10" height="10" rx="2" fill="#2F5D7C"/><text x="78" y="2554" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >米面主食</text>
+<rect x="315" y="2543" width="10" height="10" rx="2" fill="#B8843B"/><text x="333" y="2554" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >糕点甜食</text>
+<rect x="570" y="2543" width="10" height="10" rx="2" fill="#4E7C5A"/><text x="588" y="2554" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >粽叶包制</text>
+<rect x="825" y="2543" width="10" height="10" rx="2" fill="#B83B2A"/><text x="843" y="2554" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >粥羹汤品</text>
+<rect x="60" y="2569" width="10" height="10" rx="2" fill="#7A4A6B"/><text x="78" y="2580" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >节令饮品</text>
+<rect x="315" y="2569" width="10" height="10" rx="2" fill="#A97B36"/><text x="333" y="2580" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >节令菜肴</text>
+<rect x="570" y="2569" width="10" height="10" rx="2" fill="#3E6B62"/><text x="588" y="2580" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >其他小食</text>
+<rect x="60" y="by+208" width="1080" height="70" rx="4" fill="#EBE5D8"/>
+<text x="78" y="2632" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >● 朱砂节点＝国家法定节假日（4 个）　● 靛青节点＝非法定传统节日（6 个）　● 圆径恒定，不编码数量</text>
+<text x="78" y="2658" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#1F2421" text-anchor="start" >图符为 ISOTYPE-inspired 非定量类别识别符号；单符只代表该类食物，重复个数不代表数量；引线无箭头。</text>
+<text x="60" y="2720" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16" font-weight="500" fill="#B83B2A" text-anchor="start" >统计口径排除声明</text>
+<text x="60" y="2744" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >① 仅收录 10 个全国性传统节日；不含元旦、劳动节、国庆节等非传统民俗节日，不含冬至、立夏等纯节气与少数民族专项节日。</text>
+<text x="60" y="2764" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >② 法定天数依国务院令第 795 号（2025-01-01 施行），合计 7 天，不含元旦/劳动节/国庆与逐年调休连休天数。</text>
+<text x="60" y="2784" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="400" fill="#676B64" text-anchor="start" >③ 农历日期对应公历为常见浮动区间，非特定年份逐日换算；食俗按地方志书口径标注地域，不作全国唯一断言；元宵节非遗批次采信 2008 第二批并保留口径差异。</text>
+<line x1="60" y1="2804" x2="1140" y2="2804" stroke="#DED7C8" stroke-width="1"/>
+<text x="60" y="2828" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="11" font-weight="400" fill="#676B64" text-anchor="start" >数据来源：S01 国务院令第795号｜S02/S03/S08 中国非物质文化遗产网与中国政府网｜S04 冀州区政府｜S05 苏州工业园区｜S06 泉州市红十字会｜S07 济南历城区政府（详见 02-数据集与逻辑定稿/来源台账.csv）</text>
+<text x="60" y="2852" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="12" font-weight="500" fill="#1F2421" text-anchor="start" >署名：PROJECT-0001｜信息图形设计课程作业｜2026-12-26</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560"><rect width="1200" height="560" fill="#F7F3EA"/><text x="60" y="60" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="22" font-weight="500" fill="#1F2421" text-anchor="start" >数据轨资产｜类别计数条形图（派生统计表.csv 逐项复算）</text>
+<text x="60" y="92" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#676B64" text-anchor="start" >分母：习俗明细 29 条 / 食物明细 21 条（仅本图收录 10 节日，编辑分类口径）</text>
+<text x="60" y="140" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#1F2421" text-anchor="start" >习俗类别计数（n=29）</text>
+<text x="60" y="188" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >祈福纳祥</text>
+<rect x="170" y="174" width="380.0" height="20" rx="2" fill="#B8843B"/>
+<text x="558.0" y="188" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >8</text>
+<text x="60" y="236" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >游艺娱乐</text>
+<rect x="170" y="222" width="332.5" height="20" rx="2" fill="#7A4A6B"/>
+<text x="510.5" y="236" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >7</text>
+<text x="60" y="284" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >祭祖缅怀</text>
+<rect x="170" y="270" width="190.0" height="20" rx="2" fill="#2F5D7C"/>
+<text x="368.0" y="284" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >4</text>
+<text x="60" y="332" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >团圆聚餐</text>
+<rect x="170" y="318" width="142.5" height="20" rx="2" fill="#B83B2A"/>
+<text x="320.5" y="332" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >3</text>
+<text x="60" y="380" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >驱邪避疫</text>
+<rect x="170" y="366" width="142.5" height="20" rx="2" fill="#4E7C5A"/>
+<text x="320.5" y="380" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >3</text>
+<text x="60" y="428" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >乞巧祈慧</text>
+<rect x="170" y="414" width="95.0" height="20" rx="2" fill="#C66B3D"/>
+<text x="273.0" y="428" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >2</text>
+<text x="60" y="476" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >敬老孝亲</text>
+<rect x="170" y="462" width="95.0" height="20" rx="2" fill="#3E6B62"/>
+<text x="273.0" y="476" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >2</text>
+<text x="640" y="140" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="18" font-weight="500" fill="#1F2421" text-anchor="start" >食物类别计数（n=21）</text>
+<text x="640" y="188" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >其他小食</text>
+<rect x="750" y="174" width="332.5" height="20" rx="2" fill="#3E6B62"/>
+<text x="1090.5" y="188" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >7</text>
+<text x="640" y="236" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >糕点甜食</text>
+<rect x="750" y="222" width="237.5" height="20" rx="2" fill="#B8843B"/>
+<text x="995.5" y="236" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >5</text>
+<text x="640" y="284" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >米面主食</text>
+<rect x="750" y="270" width="190.0" height="20" rx="2" fill="#2F5D7C"/>
+<text x="948.0" y="284" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >4</text>
+<text x="640" y="332" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >节令饮品</text>
+<rect x="750" y="318" width="95.0" height="20" rx="2" fill="#7A4A6B"/>
+<text x="853.0" y="332" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >2</text>
+<text x="640" y="380" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >节令菜肴</text>
+<rect x="750" y="366" width="47.5" height="20" rx="2" fill="#A97B36"/>
+<text x="805.5" y="380" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >1</text>
+<text x="640" y="428" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >粽叶包制</text>
+<rect x="750" y="414" width="47.5" height="20" rx="2" fill="#4E7C5A"/>
+<text x="805.5" y="428" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >1</text>
+<text x="640" y="476" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="14" font-weight="400" fill="#1F2421" text-anchor="start" >粥羹汤品</text>
+<rect x="750" y="462" width="47.5" height="20" rx="2" fill="#B83B2A"/>
+<text x="805.5" y="476" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="13" font-weight="500" fill="#1F2421" text-anchor="start" >1</text></svg>
