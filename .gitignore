@@ -12,6 +12,7 @@ tt_ir.zip
 
 # 本地工作记录，不入库
 .workbuddy/
+*.miora
 
 # 图片文件一律不入库（仅保留文字与外链）
 *.png
